@@ -1,0 +1,22 @@
+// Import Bootstrap's SCSS
+@import "bootstrap/scss/bootstrap";
+
+// Custom variables & overrides for light theme
+$theme-colors: (
+  "primary": #2563eb,
+  "secondary": #6b7280
+);
+
+body {
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  min-height: 100vh;
+}
+.card-custom {
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(99,102,241,0.08);
+}
+.btn-primary {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}

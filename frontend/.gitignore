@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# production
+.next/
+out/
+build/
+
+# env
+.env
+.env.local
+
+# misc
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.bak
+*.tmp
